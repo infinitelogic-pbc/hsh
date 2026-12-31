@@ -12,6 +12,20 @@ To use an analogy: `hsh` is the exam proctor keeping the room quiet so your litt
     <img src="assets/hsh-logo.jpg" alt="emoji whisper face in water color and inked lines" width="300">
 </p>
 
+## Current Status 
+
+<!--- website current status START -->
+
+`hsh` is an early prototype! Immediate future work includes:
+
+- Native macOS and Windows builds utilizing [gvx](https://github.com/gfire-sigs/gvx) (currently Linux only)
+- API to drive approvals to hook up rules engines or decision models
+- Capture all traces to provide searchable context to approvals and to enable users to analyze/upload
+- Improved OAUTH onboarding for harnesses
+
+<!--- website current status END -->
+
+
 ## Overview
 
 <!--- website overview START -->

@@ -69,6 +69,7 @@ export function readmeSections() {
   return {
     explainer: renderMarkdown(extract(readme, /^<!--- website explainer START -->/, /^<!--- website explainer END -->/)),
     overview: renderMarkdown(extract(readme, /^<!--- website overview START -->/, /^<!--- website overview END -->/)),
+    currentStatus: renderMarkdown(extract(readme, /^<!--- website current status START -->/, /^<!--- website current status END -->/)),
     install: renderMarkdown(extract(readme, /^<!--- website install START -->/, /^<!--- website install END -->/))
   };
 }
