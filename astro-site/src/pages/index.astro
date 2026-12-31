@@ -15,6 +15,13 @@ const { explainer, overview, install } = readmeSections();
     <div class="col-12">
       <div class="lead" set:html={explainer} />
 
+      <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/ceIEn_vMFsM"
+                title="hsh overview video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+      </div>
+
       <h2 class="mt-5">Install</h2>
       <div class="install" set:html={install} />
 
